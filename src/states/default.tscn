@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://chtvy4017kydv"]
 
-[ext_resource type="Script" uid="uid://bebdxoood5nqe" path="res://states/TestEye.cs" id="1_onnsd"]
+[ext_resource type="Script" uid="uid://bebdxoood5nqe" path="res://scripts/TestEye.cs" id="1_onnsd"]
 [ext_resource type="Script" uid="uid://bdf2hrobq3r1k" path="res://addons/beam_eye_tracker/BeamEyeTrackerInputDevice.cs" id="2_8wru5"]
 
 [node name="Default" type="Node3D" unique_id=561232489]
