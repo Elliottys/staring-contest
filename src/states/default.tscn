@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://chtvy4017kydv"]
+
+[ext_resource type="Script" uid="uid://bebdxoood5nqe" path="res://states/TestEye.cs" id="1_onnsd"]
+[ext_resource type="Script" uid="uid://bdf2hrobq3r1k" path="res://addons/beam_eye_tracker/BeamEyeTrackerInputDevice.cs" id="2_8wru5"]
+
+[node name="Default" type="Node3D" unique_id=561232489]
+
+[node name="BeamEyeTrackerInputDevice" type="Node" parent="." unique_id=778030884]
+script = ExtResource("2_8wru5")
+metadata/_custom_type_script = "uid://bdf2hrobq3r1k"
+
+[node name="Debugging2" type="Node2D" parent="." unique_id=1973669280]
+script = ExtResource("1_onnsd")
