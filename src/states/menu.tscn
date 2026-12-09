@@ -1,3 +1,27 @@
 [gd_scene format=3 uid="uid://oga4803fabgx"]
 
+[ext_resource type="Texture2D" uid="uid://ccsn75n4w7trk" path="res://image/title.png" id="1_0igjg"]
+[ext_resource type="Texture2D" uid="uid://beeec4y1ja5yr" path="res://image/white.png" id="2_ukxy8"]
+[ext_resource type="Script" uid="uid://bt8c863my6o1f" path="res://scripts/start_game_button.gd" id="2_y0cdy"]
+
 [node name="Menu" type="Node2D" unique_id=2036699220]
+
+[node name="StartGameButton" type="Button" parent="." unique_id=1223490227]
+z_index = 999
+offset_left = 51.0
+offset_top = 100.0
+offset_right = 254.0
+offset_bottom = 131.0
+mouse_default_cursor_shape = 2
+text = "play"
+script = ExtResource("2_y0cdy")
+
+[node name="Title" type="Sprite2D" parent="." unique_id=1999431646]
+position = Vector2(32, 0)
+texture = ExtResource("1_0igjg")
+centered = false
+
+[node name="White" type="Sprite2D" parent="." unique_id=1333313869]
+z_index = -1
+scale = Vector2(64, 64)
+texture = ExtResource("2_ukxy8")

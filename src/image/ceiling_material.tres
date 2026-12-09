@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dsemlytspd0wr"]
+
+[ext_resource type="Texture2D" uid="uid://eovo5hjeac7s" path="res://image/msceiling.png" id="1_is6rx"]
+
+[resource]
+shading_mode = 0
+albedo_texture = ExtResource("1_is6rx")
+texture_filter = 0

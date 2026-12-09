@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dy0avhm1wlw6v"]
+
+[ext_resource type="Texture2D" uid="uid://17yf1jaqsyqv" path="res://image/msfloor.png" id="1_lo37v"]
+
+[resource]
+shading_mode = 0
+albedo_texture = ExtResource("1_lo37v")
+texture_filter = 0

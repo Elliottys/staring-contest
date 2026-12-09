@@ -11,16 +11,21 @@ config_version=5
 [application]
 
 config/name="Staring Contest"
-run/main_scene="uid://chtvy4017kydv"
+run/main_scene="uid://oga4803fabgx"
 config/features=PackedStringArray("4.7", "C#", "GL Compatibility")
+boot_splash/bg_color=Color(0.5019608, 0, 0.5019608, 1)
+boot_splash/image="uid://ccsn75n4w7trk"
 config/icon="res://icon.svg"
 
 [display]
 
+window/size/viewport_width=320
+window/size/viewport_height=240
 window/size/mode=4
 window/size/resizable=false
-window/stretch/mode="canvas_items"
+window/stretch/mode="viewport"
 window/stretch/aspect="expand"
+window/stretch/scale_mode="integer"
 
 [dotnet]
 
@@ -30,12 +35,8 @@ project/assembly_name="StaringContest"
 
 enabled=PackedStringArray("res://addons/beam_eye_tracker/plugin.cfg")
 
-[physics]
-
-3d/physics_engine="Jolt Physics"
-
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
-renderer/rendering_method="gl_compatibility"
-renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.5019608, 0, 0.5019608, 1)

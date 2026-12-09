@@ -1,0 +1,274 @@
+[gd_scene format=3 uid="uid://chtvy4017kydv"]
+
+[ext_resource type="Script" uid="uid://bdf2hrobq3r1k" path="res://addons/beam_eye_tracker/BeamEyeTrackerInputDevice.cs" id="1_ynugl"]
+[ext_resource type="Script" uid="uid://bebdxoood5nqe" path="res://scripts/TestEye.cs" id="2_46ofl"]
+[ext_resource type="Material" uid="uid://dy0avhm1wlw6v" path="res://image/floor_material.tres" id="3_o4kfr"]
+[ext_resource type="Material" uid="uid://dkrj7kxy4kdku" path="res://image/wall_material.tres" id="4_uc7h8"]
+[ext_resource type="Material" uid="uid://dsemlytspd0wr" path="res://image/ceiling_material.tres" id="5_rgqqo"]
+[ext_resource type="Texture2D" uid="uid://cb633at5kmont" path="res://image/tempguy.png" id="6_uc7h8"]
+[ext_resource type="Script" uid="uid://b38rpnohhl17m" path="res://scripts/breathing.gd" id="7_rgqqo"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_nlnm2"]
+
+[node name="Game" type="Node3D" unique_id=561232489]
+
+[node name="BeamEyeTrackerInputDevice" type="Node" parent="." unique_id=778030884]
+script = ExtResource("1_ynugl")
+metadata/_custom_type_script = "uid://bdf2hrobq3r1k"
+
+[node name="Debugging2" type="Node2D" parent="." unique_id=1973669280]
+script = ExtResource("2_46ofl")
+
+[node name="TempRoom" type="Node3D" parent="." unique_id=425063657]
+
+[node name="Floors" type="Node3D" parent="TempRoom" unique_id=1375959576]
+
+[node name="Floor" type="MeshInstance3D" parent="TempRoom/Floors" unique_id=545927476]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+material_override = ExtResource("3_o4kfr")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Floor2" type="MeshInstance3D" parent="TempRoom/Floors" unique_id=1597944535]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1, 0, 0)
+material_override = ExtResource("3_o4kfr")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Floor3" type="MeshInstance3D" parent="TempRoom/Floors" unique_id=805210626]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1, 0, 0)
+material_override = ExtResource("3_o4kfr")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Floor4" type="MeshInstance3D" parent="TempRoom/Floors" unique_id=1371763115]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 1)
+material_override = ExtResource("3_o4kfr")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Floor5" type="MeshInstance3D" parent="TempRoom/Floors" unique_id=1437529252]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1, 0, 1)
+material_override = ExtResource("3_o4kfr")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Floor6" type="MeshInstance3D" parent="TempRoom/Floors" unique_id=2052202994]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1, 0, 1)
+material_override = ExtResource("3_o4kfr")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Floor7" type="MeshInstance3D" parent="TempRoom/Floors" unique_id=1694105079]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 2)
+material_override = ExtResource("3_o4kfr")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Floor8" type="MeshInstance3D" parent="TempRoom/Floors" unique_id=1263457968]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1, 0, 2)
+material_override = ExtResource("3_o4kfr")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Floor9" type="MeshInstance3D" parent="TempRoom/Floors" unique_id=954003558]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1, 0, 2)
+material_override = ExtResource("3_o4kfr")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Floor10" type="MeshInstance3D" parent="TempRoom/Floors" unique_id=141412526]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 3)
+material_override = ExtResource("3_o4kfr")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Floor11" type="MeshInstance3D" parent="TempRoom/Floors" unique_id=692158348]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1, 0, 3)
+material_override = ExtResource("3_o4kfr")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Floor12" type="MeshInstance3D" parent="TempRoom/Floors" unique_id=541449721]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1, 0, 3)
+material_override = ExtResource("3_o4kfr")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Walls" type="Node3D" parent="TempRoom" unique_id=267724715]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, 0, 0)
+
+[node name="Wall" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=1535336273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.5, -0.5)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall2" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=592508266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.5)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall3" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=250157666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.5, -0.5)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall4" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=464772166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.5, -0.5)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall5" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=1992658253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -0.5)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall6" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=815370057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1.5, -0.5)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall7" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=441993017]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 0.5, 0)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall8" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=1280909750]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 0.5, 1)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall9" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=553097468]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 0.5, 2)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall10" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=1105028749]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 1.5, 2)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall11" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=1756033236]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 1.5, 1)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall12" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=2116040143]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 1.5, 0)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall13" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=1449824000]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -1.5000002, 0.5, 2.0000002)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall14" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=1376028491]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -1.5000005, 0.5, 1.0000006)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall15" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=1704444704]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -1.5, 0.5, 5.9604645e-07)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall16" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=1915980147]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -1.5, 1.5, 5.9604645e-07)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall17" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=391714441]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -1.5000005, 1.5, 1.0000006)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall18" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=1523410821]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -1.5000002, 1.5, 2.0000002)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall19" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=1969004103]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -1.5000004, 0.5, 3.0000007)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall20" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=1484954137]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -1.5000004, 1.5, 3.0000007)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall21" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=2087755884]
+transform = Transform3D(-2.1855692e-07, 0, -1, 0, 1, 0, 1, 0, -2.1855692e-07, 1.5, 0.5, 3.0000005)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Wall22" type="MeshInstance3D" parent="TempRoom/Walls" unique_id=113989785]
+transform = Transform3D(-2.1855692e-07, 0, -1, 0, 1, 0, 1, 0, -2.1855692e-07, 1.5, 1.5, 3.0000005)
+material_override = ExtResource("4_uc7h8")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Ceilings" type="Node3D" parent="TempRoom" unique_id=1138254862]
+
+[node name="Ceiling" type="MeshInstance3D" parent="TempRoom/Ceilings" unique_id=2091393]
+transform = Transform3D(-1, -3.821371e-15, 8.742278e-08, -8.742278e-08, 4.371139e-08, -1, 0, -1, -4.371139e-08, 1, 2, 0)
+material_override = ExtResource("5_rgqqo")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Ceiling2" type="MeshInstance3D" parent="TempRoom/Ceilings" unique_id=832577374]
+transform = Transform3D(-1, -3.821371e-15, 8.742278e-08, -8.742278e-08, 4.371139e-08, -1, 0, -1, -4.371139e-08, 0, 2, 0)
+material_override = ExtResource("5_rgqqo")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Ceiling3" type="MeshInstance3D" parent="TempRoom/Ceilings" unique_id=29935859]
+transform = Transform3D(-1, -3.821371e-15, 8.742278e-08, -8.742278e-08, 4.371139e-08, -1, 0, -1, -4.371139e-08, -1, 2, 0)
+material_override = ExtResource("5_rgqqo")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Ceiling4" type="MeshInstance3D" parent="TempRoom/Ceilings" unique_id=1720740839]
+transform = Transform3D(-1, -3.821371e-15, 8.742278e-08, -8.742278e-08, 4.371139e-08, -1, 0, -1, -4.371139e-08, 1, 2, 1)
+material_override = ExtResource("5_rgqqo")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Ceiling5" type="MeshInstance3D" parent="TempRoom/Ceilings" unique_id=837261607]
+transform = Transform3D(-1, -3.821371e-15, 8.742278e-08, -8.742278e-08, 4.371139e-08, -1, 0, -1, -4.371139e-08, 0, 2, 1)
+material_override = ExtResource("5_rgqqo")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Ceiling6" type="MeshInstance3D" parent="TempRoom/Ceilings" unique_id=868844589]
+transform = Transform3D(-1, -3.821371e-15, 8.742278e-08, -8.742278e-08, 4.371139e-08, -1, 0, -1, -4.371139e-08, -1, 2, 1)
+material_override = ExtResource("5_rgqqo")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Ceiling7" type="MeshInstance3D" parent="TempRoom/Ceilings" unique_id=1825294972]
+transform = Transform3D(-1, -3.821371e-15, 8.742278e-08, -8.742278e-08, 4.371139e-08, -1, 0, -1, -4.371139e-08, 1, 2, 2)
+material_override = ExtResource("5_rgqqo")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Ceiling8" type="MeshInstance3D" parent="TempRoom/Ceilings" unique_id=783432757]
+transform = Transform3D(-1, -3.821371e-15, 8.742278e-08, -8.742278e-08, 4.371139e-08, -1, 0, -1, -4.371139e-08, 0, 2, 2)
+material_override = ExtResource("5_rgqqo")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Ceiling9" type="MeshInstance3D" parent="TempRoom/Ceilings" unique_id=298681854]
+transform = Transform3D(-1, -3.821371e-15, 8.742278e-08, -8.742278e-08, 4.371139e-08, -1, 0, -1, -4.371139e-08, -1, 2, 2)
+material_override = ExtResource("5_rgqqo")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Ceiling10" type="MeshInstance3D" parent="TempRoom/Ceilings" unique_id=1565413948]
+transform = Transform3D(-1, -3.821371e-15, 8.742278e-08, -8.742278e-08, 4.371139e-08, -1, 0, -1, -4.371139e-08, 1, 2, 3)
+material_override = ExtResource("5_rgqqo")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Ceiling11" type="MeshInstance3D" parent="TempRoom/Ceilings" unique_id=1746472231]
+transform = Transform3D(-1, -3.821371e-15, 8.742278e-08, -8.742278e-08, 4.371139e-08, -1, 0, -1, -4.371139e-08, 0, 2, 3)
+material_override = ExtResource("5_rgqqo")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="Ceiling12" type="MeshInstance3D" parent="TempRoom/Ceilings" unique_id=483408595]
+transform = Transform3D(-1, -3.821371e-15, 8.742278e-08, -8.742278e-08, 4.371139e-08, -1, 0, -1, -4.371139e-08, -1, 2, 3)
+material_override = ExtResource("5_rgqqo")
+mesh = SubResource("QuadMesh_nlnm2")
+
+[node name="DeskTemp" type="CSGBox3D" parent="TempRoom" unique_id=1402125000]
+transform = Transform3D(1.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0.25, 1)
+
+[node name="TestGuy" type="Sprite3D" parent="." unique_id=801339139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0.4)
+billboard = 2
+double_sided = false
+texture_filter = 0
+texture = ExtResource("6_uc7h8")
+script = ExtResource("7_rgqqo")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=601814665]
+transform = Transform3D(1, 0, 0, 0, 0.92718387, -0.37460658, 0, 0.37460658, 0.92718387, 0, 0.5, 2.5)
+fov = 70.0

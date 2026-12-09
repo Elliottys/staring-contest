@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dkrj7kxy4kdku"]
+
+[ext_resource type="Texture2D" uid="uid://d14nnct83c4oh" path="res://image/mswall.png" id="1_vlq2j"]
+
+[resource]
+shading_mode = 0
+albedo_texture = ExtResource("1_vlq2j")
+texture_filter = 0
