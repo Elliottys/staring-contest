@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://oga4803fabgx"]
 
 [ext_resource type="Texture2D" uid="uid://ccsn75n4w7trk" path="res://image/title.png" id="1_0igjg"]
+[ext_resource type="Script" uid="uid://bkvh3ek1dsfvf" path="res://scripts/temp_exit.gd" id="1_sgs1b"]
 [ext_resource type="Texture2D" uid="uid://beeec4y1ja5yr" path="res://image/white.png" id="2_ukxy8"]
 [ext_resource type="Script" uid="uid://bt8c863my6o1f" path="res://scripts/start_game_button.gd" id="2_y0cdy"]
 
 [node name="Menu" type="Node2D" unique_id=2036699220]
+script = ExtResource("1_sgs1b")
+main_menu = true
 
 [node name="StartGameButton" type="Button" parent="." unique_id=1223490227]
 z_index = 999

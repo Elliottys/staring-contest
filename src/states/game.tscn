@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://chtvy4017kydv"]
 
+[ext_resource type="Script" uid="uid://bkvh3ek1dsfvf" path="res://scripts/temp_exit.gd" id="1_n8x21"]
 [ext_resource type="Script" uid="uid://bdf2hrobq3r1k" path="res://addons/beam_eye_tracker/BeamEyeTrackerInputDevice.cs" id="1_ynugl"]
-[ext_resource type="Script" uid="uid://bebdxoood5nqe" path="res://scripts/TestEye.cs" id="2_46ofl"]
 [ext_resource type="Material" uid="uid://dy0avhm1wlw6v" path="res://image/floor_material.tres" id="3_o4kfr"]
+[ext_resource type="Script" uid="uid://177lttkwr6k0" path="res://scripts/GameController.cs" id="3_p4vyx"]
 [ext_resource type="Material" uid="uid://dkrj7kxy4kdku" path="res://image/wall_material.tres" id="4_uc7h8"]
 [ext_resource type="Material" uid="uid://dsemlytspd0wr" path="res://image/ceiling_material.tres" id="5_rgqqo"]
 [ext_resource type="Texture2D" uid="uid://cb633at5kmont" path="res://image/tempguy.png" id="6_uc7h8"]
@@ -11,13 +12,28 @@
 [sub_resource type="QuadMesh" id="QuadMesh_nlnm2"]
 
 [node name="Game" type="Node3D" unique_id=561232489]
+script = ExtResource("1_n8x21")
 
 [node name="BeamEyeTrackerInputDevice" type="Node" parent="." unique_id=778030884]
 script = ExtResource("1_ynugl")
 metadata/_custom_type_script = "uid://bdf2hrobq3r1k"
 
-[node name="Debugging2" type="Node2D" parent="." unique_id=1973669280]
-script = ExtResource("2_46ofl")
+[node name="GameController" type="Node" parent="." unique_id=1318766559]
+script = ExtResource("3_p4vyx")
+minRegion = Vector2(96, 96)
+maxRegion = Vector2(192, 192)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="GameController" unique_id=1458335321]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -160.0
+offset_right = 160.0
+offset_bottom = 240.0
+grow_horizontal = 2
+mouse_filter = 2
+text = "Score: 0"
+horizontal_alignment = 1
 
 [node name="TempRoom" type="Node3D" parent="." unique_id=425063657]
 
