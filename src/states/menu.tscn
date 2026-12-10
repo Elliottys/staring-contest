@@ -11,10 +11,16 @@ main_menu = true
 
 [node name="StartGameButton" type="Button" parent="." unique_id=1223490227]
 z_index = 999
-offset_left = 51.0
-offset_top = 100.0
-offset_right = 254.0
-offset_bottom = 131.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 128.0
+offset_top = 104.0
+offset_right = 192.0
+offset_bottom = 136.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(32, 16)
 mouse_default_cursor_shape = 2
 text = "play"
 script = ExtResource("2_y0cdy")
