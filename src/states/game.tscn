@@ -8,6 +8,7 @@
 [ext_resource type="Material" uid="uid://dsemlytspd0wr" path="res://image/ceiling_material.tres" id="5_rgqqo"]
 [ext_resource type="Texture2D" uid="uid://cb633at5kmont" path="res://image/tempguy.png" id="6_uc7h8"]
 [ext_resource type="Script" uid="uid://b38rpnohhl17m" path="res://scripts/breathing.gd" id="7_rgqqo"]
+[ext_resource type="Script" uid="uid://omdw4musox7u" path="res://scripts/distraction_cube.gd" id="9_p4vyx"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_nlnm2"]
 
@@ -288,3 +289,8 @@ script = ExtResource("7_rgqqo")
 [node name="Camera3D" type="Camera3D" parent="." unique_id=601814665]
 transform = Transform3D(1, 0, 0, 0, 0.92718387, -0.37460658, 0, 0.37460658, 0.92718387, 0, 0.5, 2.5)
 fov = 70.0
+
+[node name="Distraction Cube" type="CSGBox3D" parent="." unique_id=1514735801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0967808, 1, -0.25)
+size = Vector3(0.25, 0.25, 0.25)
+script = ExtResource("9_p4vyx")

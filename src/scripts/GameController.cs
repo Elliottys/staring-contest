@@ -37,11 +37,15 @@ public partial class GameController : Node
 			score -= delta;
 		}
 		
-		textObject.Text = Math.Floor(score).ToString();
-		
+		if (score > 5)
+		{
+			score = 5;
+		}
 		if (score < 0)
 		{
 			GetTree().ChangeSceneToFile("res://states/menu.tscn");
 		}
+		
+		textObject.Text = Math.Floor(score).ToString();
 	}
 }
