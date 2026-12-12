@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dd8y8lkejaua3"]
+
+[ext_resource type="Script" uid="uid://bebdxoood5nqe" path="res://scripts/TestEye.cs" id="1_ugct0"]
+
+[node name="debug" type="Node2D" unique_id=593969690]
+visible = false
+script = ExtResource("1_ugct0")
